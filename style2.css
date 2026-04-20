@@ -1,0 +1,145 @@
+/* style.css */
+
+/* Reset default margin and padding */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #f4f6f8;
+  color: #333;
+  padding: 1rem;
+}
+.file-upload-wrapper {
+  margin-top: 0px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+input[type="file"] {
+ padding: 0.6rem;
+ border: 2px dashed #ccc;
+ border-radius: 8px;
+ background-color: #fff;
+ cursor: pointer;
+ transition: border-color 0.3s;
+}
+
+input[type="file"]:hover {
+ border-color: #007BFF;
+}
+.config{
+  padding: 2px;
+  margin-top: 5px;
+  margin-bottom: 0px;
+  border-radius: 5px;
+}
+button {
+ background-color: #007BFF;
+ color: #fff;
+ border: none;
+ cursor: pointer;
+}
+
+button:hover {
+ background-color: #0056b3;
+}
+
+/* style.css */
+
+/* Container yang memungkinkan scroll horizontal */
+table {
+ width: 100%;
+ border-collapse: collapse;
+ background-color: #fff;
+ box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+ border-radius: 10px;
+ overflow: hidden;
+  /* mempertahankan lebar minimum untuk struktur tabel */
+}
+
+.table-wrapper {
+ overflow-x: auto;
+ width: 100%;
+ margin: auto;
+ border-radius: 10px;
+}
+
+/* Header dan isi tabel */
+thead {
+ background-color: #007BFF;
+ color: white;
+}
+
+th, td {
+ text-align: left;
+ border-bottom: 1px solid #eee;
+ white-space: nowrap; /* agar teks tidak melorot ke bawah */
+  font-size: 0.95rem;
+}
+
+tbody tr:hover {
+ background-color: #f0f8ff;
+}
+
+/* Highlight kolom saat diklik */
+td.selected {
+ background-color: #cce5ff;
+ transition: background-color 0.3s ease-in-out;
+}
+.selectWord{
+  background-color: deepskyblue;
+}
+.correct{
+  background-color: skyblue;
+}
+.incorrect{
+  background-color: palevioletred;
+}
+#kanji{
+  font-weight: bold;
+  font-size: 18px;
+}
+/* Pagination buttons */
+#pagination {
+ display: flex;
+ justify-content: center;
+ gap: 0.5rem;
+ flex-wrap: wrap;
+}
+
+#pagination button {
+ background-color: #ffffff;
+ border: 1px solid #007BFF;
+ color: #007BFF;
+ padding: 0.5rem 0.75rem;
+ border-radius: 6px;
+ cursor: pointer;
+ transition: background-color 0.2s;
+}
+
+#pagination button:hover {
+ background-color: #007BFF;
+ color: #fff;
+}
+
+.footer {
+ margin-top: 2rem;
+ text-align: center;
+ color: #aaa;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+th, td {
+  font-size: 0.85rem;
+  padding: 0.5rem;
+}
+}
+
+.romajiOff{
+  opacity: 0;
+}

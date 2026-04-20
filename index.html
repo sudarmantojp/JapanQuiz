@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Drag and Drop Indonesia Only</title>
+  <link rel="stylesheet" href="style2.css"/>
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+</head>
+<body>
+  <div class="file-upload-wrapper">
+    <h3 id="lable"></h3>
+    <input type="file" id="fileInput" accept=".json">
+    </br>
+    <button class="config" id="validateBtn">Validate</button>
+    <button class="config" id="acakBtn">Shuffled : OFF</button>
+    <button class="config" id="romajiBtn">Romaji : ON</button>
+    <button class="config" id="dataF">Romaji</button>
+  </div>
+<div class="table-wrapper">
+  <table id="table">
+    <thead>
+      <tr>
+        <th>No</th>
+        <th>Kanji</th>
+        <th id="content">INDONESIA</th>
+      </tr>
+    </thead>
+    <tbody id="sortable">
+      <!-- Awal kosong -->
+    </tbody>
+  </table>
+</div>
+  
+</div>
+  <div class="footer">
+    
+  </div>
+
+  <div id="pagination">
+    <!-- Pagination button akan muncul di sini -->
+  </div>
+
+  <script src="main.js"></script>
+</body>
+</html>

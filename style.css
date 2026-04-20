@@ -1,0 +1,132 @@
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: #f0f2f5;
+      padding: 30px 0;
+    }
+
+    table {
+      width: 90%;
+      max-width: 1500px;
+      margin: 10px auto;
+      border-collapse: separate;
+      border-spacing: 0;
+      background: #ffffff;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+      border-radius: 16px;
+      overflow: hidden;
+    }
+
+    th {
+      background-color: #4CAF50;
+      color: #fff;
+      font-size: 20px;
+      padding: 10px 15px;
+      text-align: center;
+      letter-spacing: 0.5px;
+    }
+
+    td {
+      background-color: #fcfcfc;
+      padding: 15px;
+      text-align: center;
+      font-size: 18px;
+      border-top: 1px solid #eee;
+      transition: background-color 0.3s ease;
+    }
+
+    .dragging {
+      opacity: 0.6;
+      transform: scale(1.08);
+      background-color: #d0f0f7;
+    }
+
+    .correct {
+      background-color: #e6f4ea;
+      color: #256029;
+      font-weight: bold;
+    }
+
+    .incorrect {
+      background-color: #fdecea;
+      color: #a94442;
+      font-weight: bold;
+    }
+
+    .footer {
+      text-align: center;
+      margin-top: 40px;
+    }
+
+    button {
+      background-color: #4CAF50;
+      color: white;
+      border: none;
+      padding: 15px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    button:hover {
+      background-color: #45a049;
+      transform: translateY(-2px);
+    }
+
+    #pagination {
+      text-align: center;
+      margin-top: 30px;
+      font-size: 20px;
+    }
+
+    #pagination button {
+      margin: 0 12px;
+      padding: 12px 25px;
+      background-color: #007BFF;
+      border: none;
+      border-radius: 8px;
+      color: white;
+      font-size: 18px;
+      cursor: pointer;
+      transition: background-color 0.3s, transform 0.2s;
+    }
+
+    #pagination button:hover {
+      background-color: #0056b3;
+      transform: translateY(-2px);
+    }
+
+    #pagination span {
+      display: inline-block;
+      margin: 0 20px;
+      font-weight: bold;
+      color: #333;
+    }
+
+    .file-upload-wrapper {
+        margin-top: 0px;
+        margin-bottom: 20px;
+        text-align: center;
+    }
+
+    .file-upload-wrapper input {
+      font-size: 16px;
+    }
+    #kanji{
+      font-size: 55px;
+    }
+    #lable{
+      font-size: 35px;
+      padding-right: 20px;
+      font-weight: bold;
+      
+    }
+    .romajiOff{
+      opacity: 0;
+    }
